@@ -117,12 +117,12 @@ Arma e abilità non sono nel salvataggio: vengono ricostruite rigiocando le rico
 
 ## Le schermate
 
-**Menu**: titolo "Benvenuto nel gioco" e i due pulsanti. Lo sfondo è quello del primo livello.
+**Menu**: titolo "Benvenuto nel gioco" e i due pulsanti. Lo sfondo è lo stesso del gioco.
 
 **Schermata di combattimento**
 - in alto, il numero del livello;
 - a sinistra Nox, a destra il nemico, ciascuno con nome, barra della vita (verde, poi arancione sotto il 50% e rossa sotto il 25%) e sprite animato;
-- uno **sfondo diverso per ogni livello**;
+- lo **sfondo** del gioco, uguale per tutti i livelli;
 - in basso un **registro** con le ultime tre righe di testo: le nuove arrivano in fondo, le vecchie salgono e sbiadiscono fino a sparire;
 - i pulsanti **Attacco**, le **pozioni**, l'**abilità** (quando disponibile) e **Menu**, per tornare al menu.
 
@@ -151,3 +151,4 @@ Il progetto è partito da un'idea di gioco con cinque livelli, boss e abilità. 
 | Pulsanti del menu "Nuova partita" e "Continua" | "Inizia a giocare" (riprende o parte da zero) e "Ricomincia il gioco" |
 | Vita e cure non specificate | vita massima 100 + 40 a ogni livello; pozioni da 40; boss 4 e 5 con recupero di vita ogni due attacchi |
 | Nuvolette dei nemici, schermo nero con Madre Brassmonkey, schermate di storia | non realizzati: vedi [[Scelte e limiti]] |
+| Uno sfondo diverso per ogni livello | un solo sfondo per tutto il gioco; il codice supporta già sfondi per livello (vedi [[Estensibilità]]) |
