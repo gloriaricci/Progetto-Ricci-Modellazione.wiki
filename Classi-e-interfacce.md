@@ -121,7 +121,7 @@ Ogni boss è una sottoclasse di `Enemy` con i propri numeri. L'identificatore co
 | `OverlayView` | Il pannello a tutto schermo degli annunci, che si chiude con un clic. |
 | `LevelBackground` | Lo sfondo di un livello. Se manca l'immagine usa un colore pieno scelto in base al livello. |
 | `BackgroundProvider` (interfaccia) | Fornisce lo sfondo di un livello. `Optional.empty()` vuol dire "nessuna immagine". |
-| `ResourceBackgroundProvider` | Cerca lo sfondo del livello nelle risorse; se manca usa quello predefinito. |
+| `ResourceBackgroundProvider` | Cerca lo sfondo del livello (`level<N>.gif`); se manca usa quello predefinito (`background.gif`). Oggi esiste solo `background.gif`, quindi tutti i livelli hanno lo stesso sfondo. |
 | `ImageLoader` (interfaccia) | Carica un'immagine da un percorso. |
 | `ResourceImageLoader` | Carica le immagini dalle risorse e le tiene in cache, anche quando mancano o sono rovinate. |
 | `PixelFont` | Carica il font pixelato dalle risorse. |
@@ -148,4 +148,4 @@ Ogni boss è una sottoclasse di `Enemy` con i propri numeri. L'identificatore co
 | `images/sprites/sprites.json` | La descrizione degli sprite di Nox e dei boss: file, dimensione dei frame, scala e animazioni. Aggiungere o cambiare un'animazione non richiede di modificare il codice. |
 | `pixel.css` | Lo stile grafico: colori, bottoni, titoli e testi. |
 | `fonts/` | Il font Press Start 2P e la sua licenza. |
-| `images/` | Gli sfondi dei livelli e gli sprite. |
+| `images/` | Lo sfondo del gioco (`background.gif`) e gli sprite. |
