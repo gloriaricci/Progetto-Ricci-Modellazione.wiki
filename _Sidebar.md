@@ -8,5 +8,5 @@
 * [[Estensibilità]]
 * [[Test]]
 * [[Scelte e limiti]]
-* [[Uso dell'AI]]
+* [[Uso dell AI]]
 * [[Crediti]]
