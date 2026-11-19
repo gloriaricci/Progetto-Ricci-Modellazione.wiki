@@ -11,7 +11,7 @@ Il progetto è stato realizzato per il corso di Metodologie di Programmazione (U
 - Nessun inventario e nessun negozio: ogni arma o abilità ottenuta **sostituisce** quella precedente.
 - Due pozioni di cura per tutta la durata della partita.
 - Abilità passive (sempre attive) e un'abilità attiva, usata con un pulsante.
-- Salvataggio automatico a inizio livello: dal menu si può riprendere con "Continua".
+- Salvataggio automatico a inizio livello: dal menu "Inizia a giocare" riprende dall'ultimo checkpoint.
 
 ## Tecnologie
 
